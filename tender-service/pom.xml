@@ -65,7 +65,8 @@
 		<!-- Scheduling -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-quartz</artifactId>
+			<artifactId>spring-boot
+				-starter-quartz</artifactId>
 		</dependency>
 		<!-- Selenium Web Driver -->
 		<dependency>
@@ -79,6 +80,7 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
+
 		<dependency>
 			<groupId>io.github.bonigarcia</groupId>
 			<artifactId>webdrivermanager</artifactId>
